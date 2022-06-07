@@ -34,7 +34,7 @@
         -   [ ] As an unregistered and unauthorized user there should be a sign in button and a demo button.
 
     -   [ ] At the top left of the page (inside the nav bar), there should be a div containing a link to home and any other navigation links
-
+    -   [ ]  The navbar is correctly displayed on all page views of the website when the video player is not full screen
 
 ### Link for About Page on the Home Page
 
@@ -98,7 +98,6 @@
 
 -   Acceptance Criteria:
     -   [ ] A link/button appears in the profile dropdown for Sign out of Uflix (only when logged in)
-        -   [ ]  The navbar is correctly displayed on all page views of the website when the video player is not full screen
     -   [ ] When clicking this button/link the session ends and the user is logged out.
         -   [ ] An alert should pop up, notifying me that the website is logging me out.
         -   [ ] After logging out, the user should be redirected to the home page.
