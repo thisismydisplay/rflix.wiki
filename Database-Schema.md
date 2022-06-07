@@ -1,3 +1,3 @@
 MVP Schema
-![Netflix-MVP (4)](https://user-images.githubusercontent.com/66559149/172493375-fd6b55c5-3c06-4508-8d0d-a294b2fd6b91.png)
+![Netflix-MVP (5)](https://user-images.githubusercontent.com/66559149/172496106-50d23a63-e44c-4ca2-a86f-277eb108616d.png)
 
