@@ -135,6 +135,8 @@
         -   [ ] There is a grid/carousel of videos
         -   [ ] Upon clicking a video, I am taken to the video details
 
+# 3) Profiles
+
 ## Read Profile Page
 -   As a logged in user I want to be able to see my profiles and select the profile I want to use
     -   so that I can manage my browsing experience based on a profile I have created
@@ -154,7 +156,7 @@
     -   [ ] The 'edit profile' button will display a form/modal where I can update profile details (name, image)
     -   [ ] The form/modal will have a delete profile that prompts for confirmation and on confirmation deletes the profile (unless it is the only/default profile which does not allow deletion) and takes the user to profile selection
 
-# 3) Comments
+# 4) Comments
 
 ## Create Comments
 
@@ -182,7 +184,7 @@
   - [ ] when reading comments, a delete and edit button are shown next to comments by the logged in user-profile
   - [ ] clicking edit or delete allows me to edit or delete my comment
 
-# 4) Watchlist
+# 5) Watchlist
 
 - As user-profile I can add and remove videos from my watchlist
   - so I can save content i want to view later while browsing
@@ -193,7 +195,7 @@
   - [ ] On a video detail page if a collection is already in my watchlist I can select 'remove from my list' and the video will be removed from my watchlist
   - [ ] When I click on my watchlist I am taken to a list of videos I have added, where I can select a video to view its details and view in player
 
-# 5) Video Player
+# 6) Video Player
 
 - As a user-profile, selecting a video will render the video in a player with controls
   - so that I can consume video content and control my viewing experience
