@@ -18,7 +18,6 @@ rflix is a video streaming platform where users can stream video, create multipl
 ## 4. Comments
 
 * Logged in users can post and read all comments and edit or delete their profile's comments
-* Logged out users can read comments but not post, edit, or delete new ones
 
 ## 5. Watchlist
 
@@ -31,7 +30,8 @@ rflix is a video streaming platform where users can stream video, create multipl
 ## FUTURE BONUS FEATURES 
 
 * Series (collection of videos)
-* Video preview in thumbnails (profile autoplay/autopreview/default volume settings)
+* Video preview in thumbnails 
+* Profile settings - autoplay/autopreview/default volume
 * Search (filter by genre, polurity)
 * Kids profiles (filter by maturity rating)
 * CRUD for Series/Episodes (YouTube functionality w Netflix UI), Upload/Download and/or provide url
