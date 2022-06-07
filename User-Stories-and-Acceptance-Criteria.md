@@ -53,8 +53,8 @@
 -   Acceptance Criteria:
     -   [ ] A form appears on the landing page for Sign Up (only when not already logged in) that prompts for an email address
     -   [ ] When clicking the link/button the user is redirected to a sign up form.
-        -   [ ] Added: The form contains clear labeled fields: email, password, and confirm password
-        -   [ ] Added: The form has a "Sign Up" button"
+        -   [ ] The form contains clear labeled fields: email, password, and confirm password
+        -   [ ] The form has a "Sign Up" button"
     -   [ ] After filling out the form and clicking a Submit button an account is created.
     -   [ ] The user is redirected to the profile creation page after a successful account creation.
 
